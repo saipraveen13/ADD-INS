@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <RevitAddIns>
   <AddIn Type="Command">
-    <Assembly>C:\Users\prave\Downloads\new one\MyName\bin\Debug\net8.0-windows\MyName.dll</Assembly>
+    <Assembly>C:new one\MyName\bin\Debug\net8.0-windows\MyName.dll</Assembly>
     <AddInId>8b9c2f31-6d48-4b85-9e21-8d3a2f7c6104</AddInId>
     <FullClassName>MyNameAddin.GetElementIds</FullClassName>
     <VendorId>PRVN</VendorId>
