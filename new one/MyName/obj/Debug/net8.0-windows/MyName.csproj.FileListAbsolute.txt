@@ -1,0 +1,13 @@
+C:\Users\prave\Downloads\new one\MyName\bin\Debug\net8.0-windows\MyName.deps.json
+C:\Users\prave\Downloads\new one\MyName\bin\Debug\net8.0-windows\MyName.dll
+C:\Users\prave\Downloads\new one\MyName\bin\Debug\net8.0-windows\MyName.pdb
+C:\Users\prave\Downloads\new one\MyName\obj\Debug\net8.0-windows\MyName.csproj.AssemblyReference.cache
+C:\Users\prave\Downloads\new one\MyName\obj\Debug\net8.0-windows\MyName.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\prave\Downloads\new one\MyName\obj\Debug\net8.0-windows\MyName.AssemblyInfoInputs.cache
+C:\Users\prave\Downloads\new one\MyName\obj\Debug\net8.0-windows\MyName.AssemblyInfo.cs
+C:\Users\prave\Downloads\new one\MyName\obj\Debug\net8.0-windows\MyName.csproj.CoreCompileInputs.cache
+C:\Users\prave\Downloads\new one\MyName\obj\Debug\net8.0-windows\MyName.dll
+C:\Users\prave\Downloads\new one\MyName\obj\Debug\net8.0-windows\refint\MyName.dll
+C:\Users\prave\Downloads\new one\MyName\obj\Debug\net8.0-windows\MyName.pdb
+C:\Users\prave\Downloads\new one\MyName\obj\Debug\net8.0-windows\ref\MyName.dll
+C:\Users\prave\Downloads\new one\MyName\obj\Debug\net8.0-windows\MyName.csproj.Up2Date
